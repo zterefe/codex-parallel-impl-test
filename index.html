@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Player Controls - Track 2 Phase 1</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+      }
+
+      .app {
+        width: min(90vw, 720px);
+      }
+
+      .viewport {
+        position: relative;
+        width: 100%;
+        height: 200px;
+        border: 2px solid #888;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .player {
+        position: absolute;
+        bottom: 16px;
+        width: 40px;
+        height: 40px;
+        border-radius: 6px;
+        background: #3b82f6;
+      }
+
+      .status {
+        margin-top: 12px;
+        padding: 8px 10px;
+        border: 1px solid #8884;
+        border-radius: 6px;
+      }
+
+      .hint {
+        margin-top: 8px;
+        font-size: 0.9rem;
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="app">
+      <section class="viewport" id="viewport">
+        <div class="player" id="player" aria-label="player"></div>
+      </section>
+      <div class="status" id="status">x: 0</div>
+      <p class="hint">Use ArrowLeft / ArrowRight or A / D keys to move.</p>
+    </main>
+
+    <script src="./player-controls.js"></script>
+  </body>
+</html>
