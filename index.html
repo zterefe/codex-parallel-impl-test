@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Shell</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #111827;
+        --panel: #1f2937;
+        --text: #f9fafb;
+        --muted: #9ca3af;
+        --accent: #22d3ee;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: radial-gradient(circle at top, #1e293b 0%, var(--bg) 55%);
+        color: var(--text);
+      }
+
+      .app {
+        width: min(100%, 960px);
+        margin: 0 auto;
+        min-height: 100vh;
+        padding: 1rem;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        gap: 1rem;
+      }
+
+      .hud {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+      }
+
+      .hud-card {
+        background: color-mix(in oklab, var(--panel), black 8%);
+        border: 1px solid color-mix(in oklab, var(--accent), transparent 75%);
+        border-radius: 0.75rem;
+        padding: 0.75rem 1rem;
+      }
+
+      .hud-label {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.75rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .hud-value {
+        margin: 0.35rem 0 0;
+        font-size: clamp(1.25rem, 3vw, 1.75rem);
+        font-weight: 700;
+      }
+
+      .game-area {
+        border-radius: 1rem;
+        border: 1px dashed color-mix(in oklab, var(--accent), transparent 65%);
+        background: color-mix(in oklab, var(--panel), black 6%);
+        display: grid;
+        place-items: center;
+        text-align: center;
+        padding: 2rem 1rem;
+      }
+
+      .game-area p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .footer {
+        font-size: 0.85rem;
+        color: var(--muted);
+        text-align: center;
+      }
+
+      @media (max-width: 560px) {
+        .app {
+          padding: 0.75rem;
+        }
+
+        .hud {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="app">
+      <section class="hud" aria-label="Game HUD">
+        <article class="hud-card" aria-live="polite">
+          <p class="hud-label">Score</p>
+          <p id="score" class="hud-value">0</p>
+        </article>
+        <article class="hud-card" aria-live="polite">
+          <p class="hud-label">Time</p>
+          <p id="time" class="hud-value">00:00</p>
+        </article>
+      </section>
+
+      <section class="game-area" aria-label="Game board">
+        <p>Game canvas/board mounts here.</p>
+      </section>
+
+      <footer class="footer">Track 1 / Phase p1 scaffold</footer>
+    </main>
+
+    <script>
+      window.gameHUD = {
+        score: document.getElementById('score'),
+        time: document.getElementById('time')
+      };
+    </script>
+  </body>
+</html>
