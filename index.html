@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Player Controls - Track 2 Phase 1</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Player Controls</h1>
+      <p>Use Left/Right Arrow keys to move the player.</p>
+
+      <section id="viewport" aria-label="Game viewport">
+        <div id="player" aria-label="Player"></div>
+      </section>
+
+      <section id="state" aria-live="polite">
+        <h2>Player State</h2>
+        <p>X: <span id="player-x">0</span> px</p>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
