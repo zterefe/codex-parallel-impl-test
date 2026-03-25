@@ -1,0 +1,30 @@
+:root {
+  --viewport-width: 640px;
+  --viewport-height: 180px;
+  --player-width: 40px;
+  --player-height: 40px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 24px;
+}
+
+#viewport {
+  position: relative;
+  width: var(--viewport-width);
+  height: var(--viewport-height);
+  border: 2px solid #333;
+  background: #f4f7ff;
+  overflow: hidden;
+}
+
+#player {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  width: var(--player-width);
+  height: var(--player-height);
+  background: #2463eb;
+  border-radius: 6px;
+}

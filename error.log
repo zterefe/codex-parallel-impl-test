@@ -1,0 +1,3 @@
+[2026-03-25T20:59:00.631859+00:00] startup: base_url=https://chatgpt.com/backend-api path_style=wham
+[2026-03-25T20:59:00.633173+00:00] auth: mode=ChatGPT account_id=3bf833cc-c586-4c47-b30c-c965d0cda883
+[2026-03-25T20:59:00.633215+00:00] auth: set ChatGPT-Account-Id header: 3bf833cc-c586-4c47-b30c-c965d0cda883
